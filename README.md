@@ -76,7 +76,7 @@ docker compose up --build -d
 Then open:
 
 ```text
-http://localhost:4173/
+http://localhost:4280/
 ```
 
 To watch the container logs:
@@ -128,7 +128,7 @@ Crawlers can be saved to an email/password account, up to 5 per account (enforce
 - After 10 failed sign-ins for an email or client address within 15 minutes, further attempts get a 429 until the window passes. The counter is in memory, so it resets when the container restarts.
 - New accounts must confirm their email with a 6-digit code before they can save crawlers or edit the profile. Codes expire after 15 minutes or 5 wrong tries, and a new one can be requested once a minute. An address nobody has verified (and with no saved crawlers) can be registered again, so a mistyped or squatted sign-up can't lock the owner out.
 - **Edit profile** (the name button in the header) changes the display name and email. Changing the email needs the current password and a code sent to the new address; the old address gets a notice once the change goes through.
-- API docs: `http://localhost:4173/api/docs`.
+- API docs: `http://localhost:4280/api/docs`.
 
 #### Custom Races and Classes
 

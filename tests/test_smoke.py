@@ -28,7 +28,7 @@ class DockerPackagingTests(unittest.TestCase):
         compose = (ROOT / "docker-compose.yaml").read_text(encoding="utf-8")
         self.assertIn("crawler-builder:", compose)
         self.assertIn("dockerfile: Dockerfile", compose)
-        self.assertIn('${PORT:-4173}:80', compose)
+        self.assertIn('${PORT:-4280}:80', compose)
         self.assertIn("restart: unless-stopped", compose)
 
     def test_docker_image_runs_fastapi_with_migrations_and_volume(self) -> None:

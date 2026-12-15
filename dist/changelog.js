@@ -3,6 +3,14 @@
 // merge don't). Add an entry with every commit.
 export const CHANGELOG = [
   {
+    version: '0.20',
+    date: '2026-12-14',
+    title: 'New default port',
+    items: [
+      'The app now opens at http://localhost:4280/ by default, so it no longer clashes with Vite’s preview server on 4173. Set PORT to use a different one',
+    ],
+  },
+  {
     version: '0.19',
     date: '2026-11-25',
     title: 'Mana Potions on the Equipment page',
